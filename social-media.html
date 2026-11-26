@@ -13,16 +13,16 @@
 <meta property="og:image" content="images/426.ico">
 <!-- <meta property="og:url" content="https://example.com"> -->
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="../images/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
-<link rel="shortcut icon" href="../images/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
 <title>Furkan ARSLAN</title>
 <link rel="stylesheet" href="genel.css">
 </head>
 <body id="bodygenel">
 <header class="header">
-          <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav1" aria-expanded="false">&#9776;</button>
 <nav id="nav1">
 <a href="index.html">MY STORY</a>
 <a href="social-media.html">SOCIAL MEDIA</a>
@@ -33,22 +33,22 @@
 </header>
 <main>
 <article>
-   <img class="bayrak2"  src="../images/bayrak.webp"   width: 10%;>
+   <img class="bayrak2"  src="images/bayrak.webp"   width: 10%;>
  <div class="div1">
 <a href="https://www.instagram.com/furkanarslannn01">
-    <img class="büyüme" src="../images/insta.webp" height="60px" >
+    <img class="büyüme" src="images/insta.webp" height="60px" >
 </a>
 <a href="https://www.linkedin.com/in/furkan-arslan55"> 
-    <img class="büyüme" src="../images/linke.webp" height="60px">
+    <img class="büyüme" src="images/linke.webp" height="60px">
     <a href="https://github.com/furkanarslan55">
-    <img class="büyüme" src="../images/github.webp"  height="60px">
+    <img class="büyüme" src="images/github.webp"  height="60px">
 </a>
 
 <a href="https://x.com/furkanarslan08">
-    <img  class="büyüme"src="../images/x.webp" height="60px">
+    <img  class="büyüme"src="images/x.webp" height="60px">
 </a>
 <a href="https://medium.com/@furkanarslan55">
-    <img class="büyüme" src="../images/medium.webp" height="60px">
+    <img class="büyüme" src="images/medium.webp" height="60px">
 </a>
 </div> 
 
@@ -69,6 +69,7 @@
 
   toggleBtn.addEventListener("click", () => {
     navLinks.classList.toggle("show");
+    toggleBtn.setAttribute("aria-expanded", navLinks.classList.contains("show"));
   });
 </script>
 </body>

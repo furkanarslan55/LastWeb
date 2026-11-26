@@ -13,16 +13,16 @@
 <meta property="og:image" content="images/426.ico">
 <!-- <meta property="og:url" content="https://example.com"> -->
 <meta property="og:type" content="website">
-<link rel="icon" type="image/png" href="../images/favicon-96x96.png" sizes="96x96" />
-<link rel="icon" type="image/svg+xml" href="../images/favicon.svg" />
-<link rel="shortcut icon" href="../images/favicon.ico" />
-<link rel="apple-touch-icon" sizes="180x180" href="../images/apple-touch-icon.png" />
+<link rel="icon" type="image/png" href="images/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+<link rel="shortcut icon" href="images/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png" />
 <title>Furkan ARSLAN</title>
 <link rel="stylesheet" href="genel.css">
 </head>
 <body id="bodygenel">
 <header class="header">
-          <button class="menu-toggle" id="menu-toggle">&#9776;</button>
+          <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="nav1" aria-expanded="false">&#9776;</button>
 <nav id="nav1">
 <a href="index.html">MY STORY</a>
 <a href="social-media.html">SOCIAL MEDIA</a>
@@ -32,7 +32,7 @@
 </nav>
 </header>
 <main>
-        <img  class="bayrak2" src="../images/bayrak.webp" >
+        <img  class="bayrak2" src="images/bayrak.webp" >
 
 <article>
 <h1 style="color: aliceblue; height: 100%; text-align: center; margin-top: 15%; ">Loading...</h1>
@@ -57,6 +57,7 @@
 
   toggleBtn.addEventListener("click", () => {
     navLinks.classList.toggle("show");
+    toggleBtn.setAttribute("aria-expanded", navLinks.classList.contains("show"));
   });
 </script>
 </body>

@@ -1,4 +1,8 @@
 /* GENEL AYARLAR */
+* {
+  box-sizing: border-box;
+}
+
 #bodygenel {
   min-height: 100vh;
   margin: 0;
@@ -13,7 +17,6 @@
   padding: 0;
   background-color: black;
   flex-wrap: wrap;
-
 }
 
 a {
@@ -59,7 +62,7 @@ footer {
 
 /* GÖRSEL */
 .resim {
-  width: 250px;
+  width: 200px;
   height: auto;
   border-radius: 25px;
   margin: 20px;
@@ -172,11 +175,11 @@ td {
 
 }
 #nav1{
-    display: flex;
+  display: flex;
   gap: 20px;
 }
 #nav1 a{
-    color: white;
+  color: white;
   text-decoration: none;
   font-size: 18px;
 }
@@ -200,6 +203,15 @@ td {
 
 /* RESPONSIVE AYARLAR */
 @media (max-width: 768px) {
+  .header {
+    position: relative;
+    z-index: 1001;
+    justify-content: flex-start;
+    min-height: 56px;
+    padding: 8px 12px;
+    background-color: transparent;
+  }
+
   .kapsayici {
     flex-direction: column;
     text-align: center;
@@ -210,8 +222,23 @@ td {
     margin: 10px auto;
   }
 
+  .resim {
+    width: 180px;
+    max-width: 80%;
+  }
+
   #nav1 {
     flex-direction: column;
+  }
+
+  #nav1 a {
+    position: static;
+    margin: 0;
+  }
+
+  .gününsözü1 {
+    position: static;
+    max-width: 100%;
   }
 
   a {
@@ -229,30 +256,67 @@ td {
     padding: 15px;
     font-size: 16px;
     text-align: justify;}
-    #header{
-          flex-direction: column;
-    align-items: flex-start;
-    padding: 10px 15px;
-
-
-    }
-    .menu-toggle {
+  .menu-toggle {
     display: block;
+    padding: 4px 8px;
   }
 
   #nav1 {
     display: none;
-    flex-direction: column;
     background-color: #444;
     position: absolute;
-    top: 60px;
-    right: 20px;
-    width: 200px;
+    top: 100%;
+    left: 12px;
+    right: 12px;
     padding: 15px;
     border-radius: 8px;
+    z-index: 1002;
   }
 
-  .nav1.show {
+  #nav1.show {
     display: flex;
+  }
+
+  .bayrak2 {
+    z-index: 0;
+    width: 18%;
+  }
+
+  .teknoloji {
+    flex-wrap: wrap;
+    gap: 18px;
+    margin: 40px 12px 0;
+  }
+
+  .teknoloji img {
+    max-width: 22%;
+    height: auto;
+  }
+
+  .div1 {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20% 12px;
+  }
+
+  .div1 img {
+    max-width: 100%;
+    padding: 10px;
+  }
+
+  .tablo {
+    margin: 20% 12px 0;
+    width: auto;
+  }
+
+  table,
+  input,
+  textarea {
+    max-width: 100%;
+  }
+
+  .gününsözü2 p {
+    margin: 12px;
+    text-align: center;
   }
 }
