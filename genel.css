@@ -464,3 +464,35 @@ td {
     animation: none;
   }
 }
+
+/* FORM SAYFASI (content.html) */
+.form-gonder {
+  text-align: center;
+  background-color: gray;
+}
+
+.form-gonder button {
+  color: darkblue;
+  background-color: brown;
+}
+
+.form-notu {
+  color: aliceblue;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* TEŞEKKÜR SAYFASI (thanks.html) */
+.tesekkur {
+  min-height: calc(100vh - 60px);
+  display: grid;
+  place-content: center;
+  padding: 24px;
+  color: aliceblue;
+  text-align: center;
+}
+
+.tesekkur a {
+  position: static;
+  color: blanchedalmond;
+}
